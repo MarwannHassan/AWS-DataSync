@@ -1,0 +1,17 @@
+# Credentials and local state
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Office lock files
+~$*
